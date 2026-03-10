@@ -13,7 +13,6 @@ board.hideturtle()
 
 square_size = 60
 
-# Hermès-like light blue
 blue = "#7EC8E3"
 
 # Move to starting corner
